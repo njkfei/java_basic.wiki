@@ -1,5 +1,12 @@
 # JAVA学习总结
 
+## JAVA基础
+### JAVA类加载机制
+### JAVA类初始化顺序
+- 父类静态块
+- 子类静态块
+- 父类构造函数
+- 子类构造函数
 ## JVM原理
 ### JVM内存模型
  JVM内存分为五大部分。
@@ -33,3 +40,5 @@
 ### visualVM
 ### jstatd
 ### jmx remote
+### BTrace
+### jmx restful api
