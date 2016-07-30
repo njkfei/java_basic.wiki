@@ -1,6 +1,6 @@
-JAVA学习总结
+# JAVA学习总结
 
-## JVM
+## JVM原理
 
 ## JAVA内存模型
 
@@ -11,3 +11,13 @@ JAVA学习总结
 ## JAVA多线程
 
 ## JAVA调优
+### JAVA代码调优
+### JVM性能调优
+
+## JAVA工具集
+### jstat
+### jmap
+### jps
+### visualVM
+### jstatd
+### jmx remote
